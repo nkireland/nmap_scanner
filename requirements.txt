@@ -1,0 +1,9 @@
+# Nmap Scanner Application Requirements
+# This application uses only Python standard library modules
+# No additional packages are required
+
+# The application requires nmap to be installed on the system
+# For macOS: brew install nmap
+# For Ubuntu/Debian: sudo apt-get install nmap
+# For CentOS/RHEL: sudo yum install nmap
+# For Windows: Download from https://nmap.org/download.html
